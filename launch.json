@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug ESP Client (Final)", 
+            "type": "cppdbg", 
+            "request": "launch", 
+            // *** CONFIRMED FIX: This is the standard, correct path reference! ***
+            "program": "${workspaceFolder}/robrun_esp_client.exe", 
+            "args": [], 
+            "stopAtEntry": false, 
+            "cwd": "${workspaceFolder}", // Sets the current working directory to the project root
+            "environment": [],
+            "externalConsole": true,
+            // *** CRITICAL LINK: This must match your tasks.json label exactly! ***
+            "preBuildTask": "Build ESP Client (GCC) - Optimized" 
+        }
+    ]
+}

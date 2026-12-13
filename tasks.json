@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build ESP Client (GCC) - Optimized", 
+            "type": "shell",
+            // This command is perfect! VS Code knows where to find g++.exe if it's in your PATH.
+            "command": "g++.exe main.cpp EntityData.h -o robrun_esp_client.exe -std=c++17 -Wall -Wextra -O2 -Wpedantic",
+             
+            // ... rest of the configuration (assuming you have these lines below)
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}

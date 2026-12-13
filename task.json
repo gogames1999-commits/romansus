@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build ESP Client (GCC) - Optimized", 
+            "type": "shell",
+            "command": "g++.exe main.cpp entitydata.h -o robrun_esp_client.exe -std=c++17 -Wall -Wextra -O2 -Wpedantic", 
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "detail": "Compiles main.cpp and entitydata.h into robrun_esp_client.exe with optimizations." 
+        }
+    ]
+}
